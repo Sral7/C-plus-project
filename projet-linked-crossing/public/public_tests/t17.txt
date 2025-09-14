@@ -1,0 +1,18 @@
+# Each faiseur has 3 elements behind it.
+# Faiseur A is at (-10,0) moving right (0 rad)
+# Faiseur B is at (10,0) moving left (π rad)
+#
+8000
+
+# nombre d’entité particule puis les données d’une entité par ligne
+0
+
+# nombre d’entité faiseur puis les données d’une entité par ligne
+2
+    -10.0    0.0    0.0       1.0    5.0    3
+    10.0     0.0    3.14159   1.0    5.0    3
+
+# nombre d’articulations (0 means “no chain”)
+0
+
+CONSTRUCTION

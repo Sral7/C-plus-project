@@ -1,0 +1,12 @@
+Etat initial
+0
+1
+NEQLI
+FANEQLI
+Nombre de cycles
+0	0
+Déplacement total
+0	0
+Attente moyenne
+0
+1

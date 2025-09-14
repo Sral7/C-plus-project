@@ -1,0 +1,8 @@
+Etat initial
+0
+Nombre de cycles
+0	0
+Déplacement total
+0	0
+Attente moyenne
+0

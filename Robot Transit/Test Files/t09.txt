@@ -1,0 +1,4 @@
+SHOW_NO_CYCLES
+1
+0 0
+-1 -1

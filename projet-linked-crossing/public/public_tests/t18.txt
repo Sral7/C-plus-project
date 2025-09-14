@@ -1,0 +1,16 @@
+# t03_fixed: Faiseur A hits a tail element of Faiseur B, but B can continue
+#
+8000
+
+# No particles
+0
+
+# Two faiseurs
+2
+   0.0    0.0   0.0       1     3.0    4    # Faiseur A: Moving right
+   5.0    -25.0   1.5707       2     2.0    4    # Faiseur B: Moving right, ahead of A
+
+# No articulations (no chain)
+0
+
+CONSTRUCTION

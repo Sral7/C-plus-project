@@ -1,0 +1,25 @@
+Etat initial
+0	0 0 0
+1	1
+NEQLI
+0	0	0 1
+0	0	1 1
+0	0	1 1
+0	1	1 0
+1	1	0 1
+1	1	1 0
+FANEQLI
+0	0	0 1
+0	1	1 0
+1	1	0 1
+1	0	1 0
+0	0	0 1
+0	0	1 1
+0	0	1 0
+Nombre de cycles
+6	7
+Déplacement total
+1	2
+Attente moyenne
+0	2.00	4.00
+1	5.00	3.00
